@@ -20,7 +20,7 @@ WORKDIR /usr/src/app
 # Leverage a cache mount to /root/.npm to speed up subsequent builds.
 # Leverage a bind mounts to package.json and package-lock.json to avoid having to copy them into
 # into this layer.
-COPY package. json package-lock. json
+COPY package. json package-lock. json ./
 RUN npm ci -- omit=dev
 
 
